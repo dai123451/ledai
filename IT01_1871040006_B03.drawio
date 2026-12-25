@@ -1,0 +1,32 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="IT01_B03" name="Luu do IT01 B03">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1050">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="m_start" value="Bat dau" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="175" y="40" width="120" height="40" as="geometry"/></mxCell>
+        <mxCell id="m_menu" value="Hien thi menu 1,2,3,0 &amp; Nhap luaChon" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="135" y="110" width="200" height="50" as="geometry"/></mxCell>
+        <mxCell id="m_sw" value="switch(luaChon)" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="165" y="190" width="140" height="80" as="geometry"/></mxCell>
+        <mxCell id="m_n1" value="chucNangChinh()" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="20" y="320" width="110" height="40" as="geometry"/></mxCell>
+        <mxCell id="m_n2" value="hienThiQuyTac()" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="145" y="320" width="110" height="40" as="geometry"/></mxCell>
+        <mxCell id="m_n3" value="chucNangMoRong()" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="270" y="320" width="120" height="40" as="geometry"/></mxCell>
+        <mxCell id="m_n4" value="Tam biet" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="405" y="320" width="90" height="40" as="geometry"/></mxCell>
+        <mxCell id="m_n5" value="Lua chon khong hop le" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="510" y="320" width="120" height="40" as="geometry"/></mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="m_start" target="m_menu"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="m_menu" target="m_sw"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_n1" value="N1: 1" edge="1" parent="1" source="m_sw" target="m_n1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_n2" value="N2: 2" edge="1" parent="1" source="m_sw" target="m_n2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_n3" value="N3: 3" edge="1" parent="1" source="m_sw" target="m_n3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_n4" value="N4: 0" edge="1" parent="1" source="m_sw" target="m_n4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_n5" value="N5: default" edge="1" parent="1" source="m_sw" target="m_n5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c1_start" value="chucNangChinh(): Nhap chiSoDau" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="720" y="40" width="220" height="40" as="geometry"/></mxCell>
+        <mxCell id="c1_d1" value="chiSoDau hop le?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="750" y="110" width="160" height="70" as="geometry"/></mxCell>
+        <mxCell id="c1_d2" value="chiSoDau &gt;= 0?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="750" y="210" width="160" height="70" as="geometry"/></mxCell>
+        <mxCell id="c1_d3" value="chiSoCuoi hop le?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="750" y="310" width="160" height="70" as="geometry"/></mxCell>
+        <mxCell id="c1_d4" value="chiSoCuoi &gt;= 0?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="750" y="410" width="160" height="70" as="geometry"/></mxCell>
+        <mxCell id="c1_d5" value="chiSoCuoi &gt;= chiSoDau?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="740" y="510" width="180" height="70" as="geometry"/></mxCell>
+        <mxCell id="c1_bac" value="Phan loai kWh (N11: &lt;=50, N12: 51..100, N13: &gt;100) &amp; In hoa don" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="700" y="615" width="260" height="50" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
